@@ -1,0 +1,86 @@
+body {
+  background:#000000;
+  color:white;
+  font-family:Arial;
+  padding:20px;
+}
+
+h1, h2 { text-align:center; }
+
+button {
+  margin:10px;
+  padding:10px 18px;
+  font-size:16px;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin-bottom:40px;
+}
+
+th, td {
+  padding:8px;
+  text-align:center;
+  border-bottom:1px solid #1b9249;
+}
+
+th { background:#611313; }
+
+input {
+  width:60px;
+  text-align:center;
+  background:#a16969;
+  color:white;
+  border:1px solid #444;
+}
+
+/* podium – Top 3 ფერები */
+tr.p1 td { /* 1 ადგილი */
+  background: inherit; /* ავტომატურად ცვლის ტიმის ფერს */
+  color:rgb(255, 215, 0); /* ოქრო */
+}
+tr.p2 td { /* 2 ადგილი */
+  background: inherit;
+  color:rgb(192,192,192); /* ვერცხლი */
+}
+tr.p3 td { /* 3 ადგილი */
+  background: inherit;
+  color:rgb(205,127,50); /* ბრინჯაო */
+}
+
+/* Teams – left border (დეკორაცია) */
+.redbull { border-left:6px solid #1e2a78; }
+.ferrari { border-left:6px solid #c40000; }
+.mercedes { border-left:6px solid #00a19c; }
+.mclaren { border-left:6px solid #ff8700; }
+.aston { border-left:6px solid #0c5e4c; }
+.alpine { border-left:6px solid #0055ff; }
+.williams { border-left:6px solid #00bfff; }
+.haas { border-left:6px solid #bfbfbf; }
+.alphatauri { border-left:6px solid #888; }
+.alfa { border-left:6px solid #800080; } /* ახალი ფერი Alfa Romeo */
+
+/* Drivers Table – Team სვეტი მთლიანად ფერადი */
+#driversTable td.redbull { background:#1e2a78; color:white; }
+#driversTable td.ferrari { background:#c40000; color:white; }
+#driversTable td.mercedes { background:#00a19c; color:black; }
+#driversTable td.mclaren { background:#ff8700; color:black; }
+#driversTable td.aston { background:#005f4b; color:white; }
+#driversTable td.alpine { background:#0055ff; color:white; }
+#driversTable td.williams { background:#00bfff; color:black; }
+#driversTable td.haas { background:#bfbfbf; color:black; }
+#driversTable td.alphatauri { background:#888; color:white; }
+#driversTable td.alfa { background:#800080; color:white; } /* ახალი ფერი Alfa Romeo */
+
+/* Teams Table – Team ფერები */
+#teamsTable td.redbull { background:#1e2a78; color:white; }
+#teamsTable td.ferrari { background:#c40000; color:white; }
+#teamsTable td.mercedes { background:#00a19c; color:black; }
+#teamsTable td.mclaren { background:#ff8700; color:black; }
+#teamsTable td.aston { background:#12ad8c; color:white; }
+#teamsTable td.alpine { background:#0055ff; color:white; }
+#teamsTable td.williams { background:#00bfff; color:black; }
+#teamsTable td.haas { background:#bfbfbf; color:black; }
+#teamsTable td.alphatauri { background:#888; color:white; }
+#teamsTable td.alfa { background:#800080; color:white; } /* ახალი ფერი Alfa Romeo */
